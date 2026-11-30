@@ -2,6 +2,7 @@
 
 <a href="https://github.com/ALbody"><img src="https://img.shields.io/badge/GitHub-ALbody-181717?style=flat-square&logo=github" alt="GitHub"></a>
 <a href="https://github.com/ALbody/Portfolio"><img src="https://img.shields.io/badge/Portfolio-View%20projects-0A66C2?style=flat-square&logo=github" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/abdullah-salah-7b623931"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn"></a>
 
 ## About me
 
@@ -32,7 +33,7 @@ I’m Abdullah Salah, a developer and technology enthusiast building practical p
 
 ## Contact
 
-The best way to connect with me is through [GitHub](https://github.com/ALbody). You can also explore my work in the [Portfolio repository](https://github.com/ALbody/Portfolio).
+The best ways to connect with me are [GitHub](https://github.com/ALbody), [LinkedIn](https://www.linkedin.com/in/abdullah-salah-7b623931), or [email](mailto:abdullahsalah@gmail.com). You can also explore my work in the [Portfolio repository](https://github.com/ALbody/Portfolio).
 
 ---
 
@@ -40,4 +41,4 @@ The best way to connect with me is through [GitHub](https://github.com/ALbody). 
 
 أنا **عبدالله صلاح**، مطوّر ومهتم بالتقنية، أعمل على مشاريع في تطوير الويب، الواجهات الميسّرة، والذكاء الاصطناعي التطبيقي. أحب تحويل الأفكار إلى منتجات عملية واستكشاف حلول تقنية تركز على احتياجات المستخدم.
 
-أهتم حاليًا بـ **HTML وCSS وJavaScript**، ورؤية الحاسوب، والتعرّف على لغة الإشارة، والتقنيات المساعدة. يمكنكم الاطلاع على مشاريعي من خلال [حسابي على GitHub](https://github.com/ALbody) و[مستودع Portfolio](https://github.com/ALbody/Portfolio).
+أهتم حاليًا بـ **HTML وCSS وJavaScript**، ورؤية الحاسوب، والتعرّف على لغة الإشارة، والتقنيات المساعدة. يمكنكم التواصل معي عبر [GitHub](https://github.com/ALbody)، أو [LinkedIn](https://www.linkedin.com/in/abdullah-salah-7b623931)، أو [البريد الإلكتروني](mailto:abdullahsalah@gmail.com)، والاطلاع على مشاريعي من خلال [مستودع Portfolio](https://github.com/ALbody/Portfolio).
